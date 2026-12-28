@@ -1,0 +1,20 @@
+$ python --version
+Python 3.8.15
+
+$ python -I -B run_all.py
+starter 10 ['A', 'B', 'B2', 'C'] 88
+trial 80 [] 62
+reference 80 [] 68
+All local variants reproduced
+
+$ python -I -B tests/verify.py trial
+trial 80 [] 62
+
+$ python -I -B example_22704.py
+286 nested timelines and 5/3/2 sample passed
+
+$ python -I -B audit.py
+Nested intervals: 1001
+Round-trip migrations: 66
+Open interrupt stack: 2048 frames, terminal tick 1000000000000
+Both implementations passed exact totals and read-invariance checks.

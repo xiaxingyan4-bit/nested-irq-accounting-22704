@@ -1,0 +1,46 @@
+{
+  "version": "trial",
+  "python": "3.8.15",
+  "seed": 22704,
+  "items": {
+    "A": {
+      "points": 20,
+      "maximum": 20,
+      "result": 7
+    },
+    "B": {
+      "points": 12,
+      "maximum": 12,
+      "result": 240
+    },
+    "B2": {
+      "points": 8,
+      "maximum": 8,
+      "result": 100
+    },
+    "C": {
+      "points": 20,
+      "maximum": 20,
+      "result": 4
+    },
+    "D": {
+      "points": 10,
+      "maximum": 10,
+      "result": 62
+    },
+    "E": {
+      "points": 10,
+      "maximum": 10,
+      "result": 3
+    }
+  },
+  "blocking": [],
+  "case0": {
+    "expected": "[[[0, 2, 0, 1, 2]], [[0, 5, 0, 3, 2]]]",
+    "actual": "[[[0, 2, 0, 1, 2]], [[0, 5, 0, 3, 2]]]"
+  },
+  "scale_lines": 62,
+  "auto_80": 80,
+  "exit": 0,
+  "manual_pending": 20
+}
